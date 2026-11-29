@@ -27,7 +27,6 @@
     golangci-lint-langserver
 
     # Nvim | Formatters & Linters
-    hadolint
     prettier
     mypy
     ruff
