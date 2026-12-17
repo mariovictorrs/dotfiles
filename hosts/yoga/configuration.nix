@@ -17,6 +17,7 @@
     ../modules/hyprland.nix
     # ../modules/vpn.nix
     ../modules/tailscale.nix
+    ../modules/netbird.nix
   ];
 
   # Enable Flakes
