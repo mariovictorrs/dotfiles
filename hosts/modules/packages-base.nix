@@ -77,7 +77,7 @@
   virtualisation = {
     containers = {
       enable = true;
-      registries.settings.registries.search.registries = [ "docker.io" ];
+      registries.settings.unqualified-search-registries = [ "docker.io" ];
       containersConf.settings.engine.compose_warning_logs = false;
     };
     podman = {
