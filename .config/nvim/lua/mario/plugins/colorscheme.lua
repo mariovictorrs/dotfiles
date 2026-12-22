@@ -12,23 +12,21 @@ return {
     "catppuccin/nvim",
     name = "catppuccin",
     priority = 1000,
-    config = function()
+    config = function(_, opts)
+      require("catppuccin").setup(opts)
       vim.cmd.colorscheme("catppuccin-mocha")
     end,
     opts = {
       integrations = {
         dap = true,
         dap_ui = true,
-        cmp = true,
         blink_cmp = true,
         dashboard = true,
         gitsigns = true,
-        headlines = true,
         dropbar = {
           enabled = false,
           color_mode = true, -- enable color for kind's texts, not just kind's icons
         },
-        indent_blankline = { enabled = true },
         lsp_trouble = true,
         mason = true,
         markdown = true,
@@ -53,15 +51,10 @@ return {
           },
         },
         semantic_tokens = true,
-        telescope = true,
         treesitter = true,
         treesitter_context = true,
         which_key = true,
         harpoon = true,
-        illuminate = {
-          enabled = true,
-          lsp = false,
-        },
       },
     },
   },

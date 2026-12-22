@@ -1,5 +1,5 @@
 return {
   "windwp/nvim-ts-autotag",
-  events = { "BufReadPre", "BufNewFile" },
+  event = { "BufReadPre", "BufNewFile" },
   config = true,
 }
