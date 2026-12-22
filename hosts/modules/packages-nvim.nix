@@ -18,6 +18,7 @@
     gopls
     eslint_d
     vtsls
+    vue-language-server
     tailwindcss-language-server
     rust-analyzer
     zls

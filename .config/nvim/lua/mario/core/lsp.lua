@@ -1,6 +1,3 @@
--- The config `vim.lsp.enable({})` is not necessary
--- LSP servers are enabled automatically via mason-lspconfig (automatic_enable = true)
-
 vim.diagnostic.config({
   -- virtual_lines = true,
   virtual_text = {

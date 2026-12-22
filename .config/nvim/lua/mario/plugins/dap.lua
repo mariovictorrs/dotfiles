@@ -16,16 +16,15 @@ return {
       require("dap-go").setup()
       require("nvim-dap-virtual-text").setup({})
 
+      local js_debug = vim.fn.executable("js-debug") == 1
       dap.adapters["pwa-node"] = {
         type = "server",
         host = "localhost",
         port = "${port}",
         executable = {
-          command = "node",
-          args = {
-            vim.fn.stdpath("data") .. "/mason/packages/js-debug-adapter/js-debug/src/dapDebugServer.js",
-            "${port}",
-          },
+          command = js_debug and "js-debug" or "node",
+          args = js_debug and { "${port}" }
+            or { vim.fn.stdpath("data") .. "/mason/packages/js-debug-adapter/js-debug/src/dapDebugServer.js", "${port}" },
         },
       }
       dap.adapters["node"] = function(cb, config)
