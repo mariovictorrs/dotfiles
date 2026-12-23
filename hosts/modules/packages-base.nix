@@ -1,6 +1,6 @@
 # Base system packages and utilities
 # Essential tools for development, system management, and desktop use
-{ config, pkgs, ... }:
+{ pkgs, ... }:
 
 {
   # Install firefox.
@@ -26,6 +26,7 @@
     stow
     lazygit
     tmux
+    zellij
     ripgrep
     fzf
     bat
