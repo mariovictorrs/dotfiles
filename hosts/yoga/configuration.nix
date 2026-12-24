@@ -2,7 +2,7 @@
 # your system.  Help is available in the configuration.nix(5) man page
 # and in the NixOS manual (accessible by running 'nixos-help').
 
-{ config, pkgs, ... }:
+{ pkgs, ... }:
 
 {
   imports = [
@@ -14,7 +14,6 @@
     ../modules/packages-base.nix
     ../modules/packages-nvim.nix
     ../modules/gnome-desktop.nix
-    ../modules/hyprland.nix
     # ../modules/vpn.nix
     ../modules/tailscale.nix
     ../modules/netbird.nix
