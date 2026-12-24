@@ -15,6 +15,8 @@
 //     }
 // }
 
+keybinds preset="unlock-first" unlock="Ctrl Space" {}
+
 // Plugin aliases - can be used to change the implementation of Zellij
 // changing these requires a restart to take effect
 // Built-in aliases cannot be deleted: this block can only add to or override them
@@ -310,7 +312,7 @@ context_menu {
 // "default" and "default-light" pair is bundled as "classic".
 // Default: default
 //
-// theme "default"
+theme "tokyo-night-dark"
 
 // Themes to use when the host terminal reports a dark or light color palette.
 // When neither is set and no `theme` is set either, the bundled "default" and
@@ -357,7 +359,7 @@ context_menu {
 // Valid values: positive integers
 // Default: 10000
 //
-// scroll_buffer_size 10000
+scroll_buffer_size 50000
 
 // Provide a command to execute when copying text. The text will be piped to
 // the stdin of the program to perform the copy. This can be used with
@@ -729,6 +731,12 @@ web_client {
 // with the whole section absent the terminal behaves exactly as it does with no
 // configuration at all.
 //
+terminal {
+    font "JetBrainsMono Nerd Font Mono"
+    window_decorations false
+    startup_mode "maximized"
+}
+
 // terminal {
 //     // Font family to render with, resolved through the system's font
 //     // configuration. An unresolvable family falls back to the built-in font.
