@@ -1109,3 +1109,4 @@ terminal {
 //     // Show the program and command text in desktop notifications.
 //     notification_details true
 // }
+show_startup_tips false
