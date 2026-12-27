@@ -63,7 +63,6 @@ return {
         zls = "zls",
         dockerls = "docker-langserver",
         docker_compose_language_service = "docker-compose-langserver",
-        vue_ls = "vue-language-server",
         jsonls = "vscode-json-language-server",
         pyright = "pyright-langserver",
         nil_ls = "nil",
