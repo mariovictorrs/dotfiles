@@ -52,9 +52,6 @@ vim.opt.autoread = true
 -- Update the title of the window depending on what's currently going on
 vim.opt.title = true
 
--- Sync clipboard between OS and Neovim.
--- vim.opt.clipboard = "unnamedplus"
-
 -- Set backspace behavior
 vim.opt.backspace = { "indent", "eol", "start" }
 vim.opt.listchars = {
@@ -71,7 +68,3 @@ vim.opt.listchars = {
 vim.opt.completeopt = "menu,menuone"
 
 vim.opt.winborder = "rounded"
-
--- Undercurl | Maybe this is needed in some terminals
--- vim.cmd([[let &t_Cs = "\e[4:3m"]])
--- vim.cmd([[let &t_Ce = "\e[4:0m"]])

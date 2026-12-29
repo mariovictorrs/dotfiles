@@ -1,8 +1,6 @@
 vim.diagnostic.config({
-  -- virtual_lines = true,
   virtual_text = {
-    source = true, -- Or "if_many"
-    -- prefix = "●", -- Could be '■', '▎', 'x'
+    source = true,
   },
   underline = true,
   update_in_insert = false,
