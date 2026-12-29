@@ -66,9 +66,15 @@ return {
     },
     extra_scp_args = {},
     git = {
-      add = function(path) return false end,
-      mv = function(src_path, dest_path) return false end,
-      rm = function(path) return false end,
+      add = function(path)
+        return false
+      end,
+      mv = function(src_path, dest_path)
+        return false
+      end,
+      rm = function(path)
+        return false
+      end,
     },
     float = {
       padding = 2,
@@ -76,7 +82,9 @@ return {
       max_height = 0,
       border = "rounded",
       win_options = { winblend = 0 },
-      override = function(conf) return conf end,
+      override = function(conf)
+        return conf
+      end,
     },
     preview = {
       max_width = 0.9,
@@ -106,7 +114,9 @@ return {
   keys = {
     {
       "-",
-      function() require("oil").toggle_float() end,
+      function()
+        require("oil").toggle_float()
+      end,
     },
   },
 }

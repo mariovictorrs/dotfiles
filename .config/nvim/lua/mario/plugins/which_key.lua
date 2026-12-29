@@ -24,10 +24,10 @@ return {
     keys = { scroll_down = "<c-d>", scroll_up = "<c-u>" },
     win = { border = "rounded" },
     layout = { align = "left" },
-    filter = function(_) return true end,
+    filter = function(_)
+      return true
+    end,
     show_help = true,
     triggers = { { "<auto>", mode = "nxso" } },
   },
-
-
 }
