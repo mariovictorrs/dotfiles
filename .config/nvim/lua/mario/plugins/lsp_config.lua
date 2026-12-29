@@ -19,7 +19,6 @@ return {
     vim.lsp.enable({
       "lua_ls",
       "gopls",
-      "eslint",
       "oxlint",
       "vtsls",
       "tailwindcss",
@@ -27,7 +26,6 @@ return {
       "zls",
       "dockerls",
       "docker_compose_language_service",
-      "jsonls",
       "pyright",
       "nil_ls",
       "marksman",

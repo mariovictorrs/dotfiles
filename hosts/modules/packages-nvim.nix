@@ -17,7 +17,6 @@
     lua-language-server
     gopls
     vtsls
-    vscode-langservers-extracted
     tailwindcss-language-server
     rust-analyzer
     rustc
@@ -31,6 +30,7 @@
 
     # Nvim | Formatters & Linters
     prettier
+    eslint_d
     oxlint
     hadolint
     mypy

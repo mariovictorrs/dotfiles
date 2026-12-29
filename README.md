@@ -12,7 +12,9 @@ and JavaScript debug adapter (`js-debug`) are not included in the Brewfile.
 Where supported, install them with Nix (`nil`, `statix`,
 `docker-compose-language-service`, and `vscode-js-debug`) to enable those features.
 
-ESLint diagnostics require ESLint and its configuration in the project.
+ESLint diagnostics use `eslint_d` and require ESLint and its configuration in the
+project. Open Neovim from the project directory so `eslint_d` can find them.
+ESLint code actions and JSON language-server features are not configured.
 Oxlint is enabled for projects that configure it. If both linters are enabled,
 their overlapping rules can report duplicate diagnostics. TypeScript Oxlint
 configs require the Node-based Oxlint package in the project.
