@@ -2,6 +2,15 @@ local function augroup(name)
   return vim.api.nvim_create_augroup("custom_" .. name, { clear = true })
 end
 
+vim.filetype.add({
+  filename = {
+    ["compose.yaml"] = "yaml.docker-compose",
+    ["compose.yml"] = "yaml.docker-compose",
+    ["docker-compose.yaml"] = "yaml.docker-compose",
+    ["docker-compose.yml"] = "yaml.docker-compose",
+  },
+})
+
 -- Highlight on yank
 vim.api.nvim_create_autocmd("TextYankPost", {
   group = augroup("highlight_yank"),
@@ -85,5 +94,19 @@ vim.api.nvim_create_autocmd("FileType", {
       return
     end
     pcall(vim.treesitter.start, ev.buf, lang)
+  end,
+})
+
+vim.api.nvim_create_autocmd("LspProgress", {
+  group = augroup("lsp_progress"),
+  callback = function(ev)
+    local client = vim.lsp.get_client_by_id(ev.data.client_id)
+    if not client then
+      return
+    end
+    local status = vim.lsp.status()
+    if status ~= "" then
+      vim.notify(status, vim.log.levels.INFO, { id = "lsp_progress_" .. client.id, title = client.name })
+    end
   end,
 })
