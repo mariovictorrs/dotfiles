@@ -13,7 +13,7 @@ Where supported, install them with Nix (`nil`, `statix`,
 `docker-compose-language-service`, and `vscode-js-debug`) to enable those features.
 
 ESLint diagnostics use `eslint_d` and require ESLint and its configuration in the
-project. Open Neovim from the project directory so `eslint_d` can find them.
+project. The linter runs from the nearest ESLint configuration or `package.json`.
 ESLint code actions and JSON language-server features are not configured.
 Oxlint is enabled for projects that configure it. If both linters are enabled,
 their overlapping rules can report duplicate diagnostics. TypeScript Oxlint
