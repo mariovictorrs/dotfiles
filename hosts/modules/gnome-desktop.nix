@@ -1,5 +1,5 @@
 # GNOME desktop environment, using GDM
-{ config, pkgs, ... }:
+{ pkgs, ... }:
 
 {
   services = {

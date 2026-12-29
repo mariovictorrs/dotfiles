@@ -1,6 +1,6 @@
 # User configuration module
 # Defines user account setup, groups, and shell preferences
-{ config, pkgs, ... }:
+{ pkgs, ... }:
 
 {
   # Define a user account. Don't forget to set a password with 'passwd'.
