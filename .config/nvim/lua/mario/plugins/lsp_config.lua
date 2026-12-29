@@ -20,6 +20,7 @@ return {
       "lua_ls",
       "gopls",
       "eslint",
+      "oxlint",
       "vtsls",
       "tailwindcss",
       "rust_analyzer",

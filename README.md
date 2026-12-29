@@ -13,6 +13,9 @@ Where supported, install them with Nix (`nil`, `statix`,
 `docker-compose-language-service`, and `vscode-js-debug`) to enable those features.
 
 ESLint diagnostics require ESLint and its configuration in the project.
+Oxlint is enabled for projects that configure it. If both linters are enabled,
+their overlapping rules can report duplicate diagnostics. TypeScript Oxlint
+configs require the Node-based Oxlint package in the project.
 
 Neovim uses CodeDiff for reviewing changes: open a Git repository and press
 `<leader>gD`, or run `:CodeDiff`. The plugin downloads its native diff library

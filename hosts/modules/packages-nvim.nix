@@ -31,6 +31,7 @@
 
     # Nvim | Formatters & Linters
     prettier
+    oxlint
     hadolint
     mypy
     ruff
