@@ -28,7 +28,6 @@ return {
           color_mode = true, -- enable color for kind's texts, not just kind's icons
         },
         lsp_trouble = true,
-        mason = true,
         markdown = true,
         native_lsp = {
           enabled = true,

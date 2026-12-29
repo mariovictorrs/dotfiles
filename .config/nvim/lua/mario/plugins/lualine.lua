@@ -24,7 +24,7 @@ return {
           },
         },
       },
-      extensions = { "neo-tree", "lazy", "trouble", "mason", "oil" },
+      extensions = { "lazy", "trouble", "oil" },
     })
   end,
 }

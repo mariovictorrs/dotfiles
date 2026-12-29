@@ -6,6 +6,18 @@ My personal dotfiles for NixOS configuration management.
 
 Clone this repo in the `$HOME` directory and run `stow` to symlink the dotfiles.
 
+On macOS, install the Neovim tools with `brew bundle --file Brewfile`. The
+optional Nix language server (`nil`), `statix`, Docker Compose language server,
+and JavaScript debug adapter (`js-debug`) are not included in the Brewfile.
+Where supported, install them with Nix (`nil`, `statix`,
+`docker-compose-language-service`, and `vscode-js-debug`) to enable those features.
+
+ESLint diagnostics require ESLint and its configuration in the project.
+
+Neovim uses CodeDiff for reviewing changes: open a Git repository and press
+`<leader>gD`, or run `:CodeDiff`. The plugin downloads its native diff library
+on first use.
+
 ## NixOS Hosts
 
 See [`hosts/README.md`](./hosts/README.md) for information on configuring and adding new NixOS hosts using the modularized configuration system.

@@ -26,6 +26,7 @@ _darcs
 
 # Mac OS
 .DS_Store
+^/Brewfile$
 
 # Install scripts
 install_linux.sh

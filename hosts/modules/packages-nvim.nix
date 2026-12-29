@@ -1,6 +1,6 @@
 # Neovim development tools
 # LSP servers, formatters, linters, and debuggers for various languages
-{ config, pkgs, ... }:
+{ pkgs, ... }:
 
 {
   environment.systemPackages = with pkgs; [
@@ -16,10 +16,13 @@
     nil
     lua-language-server
     gopls
-    eslint_d
     vtsls
+    vscode-langservers-extracted
     tailwindcss-language-server
     rust-analyzer
+    rustc
+    cargo
+    rustfmt
     zls
     dockerfile-language-server
     docker-compose-language-service
@@ -28,6 +31,7 @@
 
     # Nvim | Formatters & Linters
     prettier
+    hadolint
     mypy
     ruff
     gotools

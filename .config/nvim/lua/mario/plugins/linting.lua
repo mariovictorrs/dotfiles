@@ -5,11 +5,6 @@ return {
   config = function()
     require("lint").linters_by_ft = {
       dockerfile = { "hadolint" },
-      javascript = { "eslint_d" },
-      typescript = { "eslint_d" },
-      javascriptreact = { "eslint_d" },
-      typescriptreact = { "eslint_d" },
-      svelte = { "eslint_d" },
       python = { "ruff" },
       nix = { "statix" },
     }
