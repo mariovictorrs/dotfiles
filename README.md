@@ -19,9 +19,12 @@ Oxlint is enabled for projects that configure it. If both linters are enabled,
 their overlapping rules can report duplicate diagnostics. TypeScript Oxlint
 configs require the Node-based Oxlint package in the project.
 
-Neovim uses CodeDiff for reviewing changes: open a Git repository and press
-`<leader>gD`, or run `:CodeDiff`. The plugin downloads its native diff library
-on first use.
+Neovim uses DiffBandit for Git review: press `<leader>dv` to open the Changes
+panel with working-tree changes and a diff preview, `<leader>dp` to open the
+GitHub PR review workbench, or run
+`:DiffBandit merge` in a conflicted buffer. PR reviews use an authenticated `gh`
+CLI; comments and suggestions can be staged in the workbench and submitted with
+`S`. The optional native core is not required; DiffBandit falls back to pure Lua.
 
 ## NixOS Hosts
 
