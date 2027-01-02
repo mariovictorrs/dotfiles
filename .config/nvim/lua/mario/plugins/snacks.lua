@@ -9,6 +9,7 @@ return {
         explorer = {
           hidden = true,
           tree = true,
+          auto_close = true,
           layout = { preset = "sidebar", preview = false },
         },
       },
